@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: FTgirl
-  productName: CrossdresserKiller
+  productName: FeminizationDevice2
   defaultCursor: {fileID: 2800000, guid: 539f8e0606cf15541afd80a38fac2d10, type: 3}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -141,7 +141,7 @@ PlayerSettings:
   vulkanEnableLateAcquireNextImage: 0
   vulkanEnableCommandBufferRecycling: 1
   loadStoreDebugModeEnabled: 0
-  bundleVersion: 0.0.1
+  bundleVersion: Ver.0.0.1
   preloadedAssets:
   - {fileID: -944628639613478452, guid: e3d7cb309cd97cb4998aceb684f33068, type: 3}
   metroInputSource: 0
@@ -165,7 +165,7 @@ PlayerSettings:
   androidMaxAspectRatio: 2.1
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.FTgirl.CrossdresserKiller
+    Android: com.FTgirl.FeminizationDevice2
     Standalone: com.Unity-Technologies.com.unity.template.urp-blank
     iPhone: com.octoberstudio.monstersurvivors
   buildNumber:
